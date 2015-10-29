@@ -61,7 +61,7 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 2. Click on the **Launch Instance** button
 
-   ![Imgur](http://imgur.com/6HQy5N5)
+   ![Imgur](http://i.imgur.com/6HQy5N5.png)
 
 3. Select **Oregon** as the region in which to launch 
 

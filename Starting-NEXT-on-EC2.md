@@ -1,0 +1,113 @@
+The purpose of this guide is take users with no prior experience in Amazon's AWS/EC2 cloud infrastructure from zero to running experiments with NEXT on an EC2 machine.  
+
+There are five steps: 
+
+* [Setting up your AWS account](#account)
+* [Set up an AWS access key](#secretkey)
+* [Set up an AWS key pair](#keypair)
+* [Starting a computer on EC2 running NEXT](#start)
+* [Starting an experiment on NEXT](#experiment)
+
+For the first three steps, Amazon also provide their own getting started guide, so users seeking further detail on EC2-specific topics should look [there](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html).  
+
+### Quickstart guide for users familiar with EC2
+
+* Create (or otherwise possess):
+ * An AWS account
+ * An AWS access key ID
+ * An AWS secret key
+ * A named AWS keypair
+* Start an EC2 machine with the following specifications:
+ * Amazon machine image (AMI) with the ID specified [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID)
+ * Machine type `c3.8xlarge` or better
+ * At least 20 GB of storage
+ * Ports 80 and 8000 open to the world (or to only the IPs of every computer you want to allow, if you know these in advance and care about this)
+
+### <a name="account"></a>Create an Amazon AWS account
+
+1. Go to `http://aws.amazon.com/` and click **Sign Up**.
+
+2. Follow the on-screen instructions until you are logged into the AWS console.
+
+### <a name="secretkey"></a>Create an access key
+
+1. Go to the **Security Credentials** in the dropdown under your name.
+
+   ![Imgur](http://i.imgur.com/rbL5Rg2.png)
+
+2. Click on the **Access Keys (Access Key ID and Secret Access Key)** tab.
+
+   ![Imgur](http://i.imgur.com/z0Ms8ys.png)
+
+3. Click the **create new access key** button. In the corresponding pop-up, click **show access keys**. Write your Access Key ID and Secret Access Key down or save them to a secure location for later reference.
+
+### <a name="keypair"></a>Create a key pair
+
+1. Go to the AWS EC2 console. 
+
+2. Click on **Security Groups** in the left navbar.
+
+   ![Imgur](http://i.imgur.com/Lxf5bfC.png)
+
+3. Click **Create Key Pair** and download your private `.pem` key file. Then use the following command to set the permissions of your private key file so that only you can read it:
+   ```
+   $ chmod 400 [my_private_key_name].pem
+   ```
+
+
+### <a name="start"></a>Start NEXT on EC2
+
+1. Go to the AWS EC2 console. 
+
+2. Click on the **Launch Instance** button
+
+   ![Imgur]()
+
+3. Select **Oregon** as the region in which to launch 
+
+   ![Imgur]()
+
+4. Select **Community AMIs** on the left-side panel and search for the AMI ID found [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID)
+
+   ![Imgur]()
+
+5. Select a machine type to suit your needs.  Active learning experiments require a machine with at least 32 cores and at least 60GB of memory.  We recommend at least type `c3.8xlarge`.  Then click **Next: Configure Instance Details**.
+
+   ![Imgur]()
+
+6. The only option on this screen that you may wish to change is to tick the **Request Spot Instances** box.  See the description [here](Spot_instances) for the ramifications of this.  If your purposes make the cost of not doing this (maybe 2 USD/hour for the time the computer is on) immaterial, don't tick this box.  Click **Next: Add storage**.  
+
+   ![Imgur]()
+
+7. Expand the root volume to at least 20 GB.  Then click **Next: Tag instance**
+
+   ![Imgur]()
+
+8. Give your instance a name (what name you choose isn't particularly important, but make it different from any other instances you have created).  Then click **Next: Configure Security Group**
+
+   ![Imgur]()
+
+9. Click **Add Rule** twice.  In the **Port Range** boxes for the two new rules, enter `80` in the first, and `8000` in the second.  Then click **Review and Launch**
+
+   ![Imgur]()
+
+10. Click **Launch** 
+
+   ![Imgur]()
+
+11. Return to the EC2 dashboard and click **Instances** in the left-hand panel.
+
+   ![Imgur]()
+
+12. Locate the instance by name in the list of instances that comes up and click it.  This will bring up the instance details in the lower panel.  In particular, the text after **Public DNS** is the URL of the machine.  Copy this and paste it into a new browser tab to see your NEXT dashboard.  This may take up to 20 minutes to come online after the instance indicates a status of "Running".  
+
+   ![Imgur]()
+
+13. If your dashboard is not coming up and you have waited a good 20 minutes, right-click your instance in the instance list on the AWS console and select **Reboot**
+
+   ![Imgur]()
+
+
+### <a name="experiment"></a>Start an experiment on NEXT
+
+Need to figure out how this works

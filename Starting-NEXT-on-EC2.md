@@ -35,11 +35,11 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 1. Go to the **Security Credentials** in the dropdown under your name.
 
-   ![Imgur](http://i.imgur.com/rbL5Rg2.png)
+   ![Imgur](http://i.imgur.com/gKZrhjg.png)
 
 2. Click on the **Access Keys (Access Key ID and Secret Access Key)** tab.
 
-   ![Imgur](http://i.imgur.com/z0Ms8ys.png)
+   ![Imgur](http://i.imgur.com/ZXMLyOX.png)
 
 3. Click the **create new access key** button. In the corresponding pop-up, click **show access keys**. Write your Access Key ID and Secret Access Key down or save them to a secure location for later reference.
 
@@ -63,15 +63,15 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 2. Click on the **Launch Instance** button
 
-   ![Imgur](http://imgur.com/AR510CK.png)
+   ![Imgur](http://i.imgur.com/ydJ5NsR.png)
 
-3. Select **Oregon** as the region in which to launch 
+3. Select **Oregon** as the region in which to launch (otherwise the AMI can't be found)
 
-   ![Imgur](http://i.imgur.com/9PlnTke.png)
+   ![Imgur](http://i.imgur.com/tO2k1EB.png)
 
 4. Select **Community AMIs** on the left-side panel and use the search box to search for the AMI ID found [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID). Once you find it, click **Select** on the right.
 
-   ![Imgur](http://imgur.com/16xcEmD.png)
+   ![Imgur](http://i.imgur.com/EDxSeJt.png)
 
 5. Select a machine type to suit your needs.  Active learning experiments require a lot of computation resources.  We recommend at least type `c3.8xlarge` which has 32 cores and 60GB of memory if you plan on running an experiment that has a large number of participants.  Then click **Next: Configure Instance Details**.
 

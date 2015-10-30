@@ -14,14 +14,13 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 * Create (or otherwise possess):
  * An AWS account
- * An [AWS access key ID][AWS docs] (needed after NEXT starts)
- * An [AWS secret key][AWS docs] (needed after NEXT starts)
+ * An [AWS access key ID][AWS docs], [AWS secret key][AWS docs] (needed after NEXT starts)
  * A named AWS keypair
-* Start an EC2 machine with the following specifications:
- * Amazon machine image (AMI) with the ID specified [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID)
- * Machine type `c3.8xlarge` or better
- * At least 20 GB of storage
- * Ports 80 and 8000 open to the world (or to only the IPs of every computer you want to allow, if you know these in advance and care about this)
+* Start an EC2 machine **with the following specifications:**
+ * Amazon machine image (AMI) with the **ID specified [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID)**
+ * Machine type **`c3.8xlarge`** or better
+ * At least **100 GB** of storage
+ * **Ports 80 and 8000 open to the world** (or to only the IPs of every computer you want to allow, if you know these in advance and care about this)
 
 [AWS docs]:http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSGettingStartedGuide/AWSCredentials.html
 
@@ -81,7 +80,7 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
    ![Imgur](http://imgur.com/0qoRM9S.png)
 
-7. Expand the root volume to at least 20 GB by locating the box under "Size (GiB)" and placing in there a value at least 20.  Then click **Next: Tag instance**
+7. Expand the root volume to at least 100 GB by locating the box under "Size (GiB)" and placing in there a value at least 100.  Then click **Next: Tag instance**
 
    ![Imgur](http://imgur.com/AaOJHbk.png)
 

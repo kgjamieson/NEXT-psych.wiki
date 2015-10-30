@@ -61,11 +61,11 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 2. Click on the **Launch Instance** button
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/AR510CK.png)
 
 3. Select **Oregon** as the region in which to launch 
 
-   ![Imgur]()
+   ![Imgur](http://i.imgur.com/9PlnTke.png)
 
 4. Select **Community AMIs** on the left-side panel and search for the AMI ID found [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID). Once you find it, click **Select** on the right.
 
@@ -104,5 +104,4 @@ For the first three steps, Amazon also provide their own getting started guide, 
 13. If your dashboard is not coming up and you have waited a good 20 minutes, right-click your instance in the instance list on the AWS console and select **Reboot**
 
    ![Imgur](http://imgur.com/eLfWGTl.png)
-
 

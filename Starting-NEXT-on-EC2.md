@@ -57,7 +57,7 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 ### <a name="start"></a>Start NEXT on EC2
 
-1. Go to the AWS EC2 console. 
+1. Go to the AWS EC2 console.  If you are somewhere in the console, return to the main page by clicking the orange cube at the top left and then click "EC2" on the main menu page (should be around the top left).  
 
 2. Click on the **Launch Instance** button
 
@@ -67,7 +67,7 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
    ![Imgur](http://i.imgur.com/9PlnTke.png)
 
-4. Select **Community AMIs** on the left-side panel and search for the AMI ID found [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID). Once you find it, click **Select** on the right.
+4. Select **Community AMIs** on the left-side panel and use the search box to search for the AMI ID found [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID). Once you find it, click **Select** on the right.
 
    ![Imgur](http://imgur.com/16xcEmD.png)
 
@@ -75,11 +75,11 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
    ![Imgur](http://imgur.com/hnNJpGr.png)
 
-6. If money is no object for you, click **Next: Add storage**.  Otherwise, there is a potentially cheaper option accessible from this screen, but with several caveats.  To read about this and its potential ramifications, [click here](Spot_instances).  Click on **Next: Add Storage**
+6. If money is no object for you, click **Next: Add storage**.  Otherwise, there is a potentially cheaper option accessible from this screen, but with several caveats.  To read about this and its potential ramifications, [click here](https://github.com/kgjamieson/NEXT-psych/wiki/Spot-instances).  Click on **Next: Add Storage**
 
    ![Imgur](http://imgur.com/0qoRM9S.png)
 
-7. Expand the root volume to at least 20 GB.  Then click **Next: Tag instance**
+7. Expand the root volume to at least 20 GB by locating the box under "Size (GiB)" and placing in there a value at least 20.  Then click **Next: Tag instance**
 
    ![Imgur](http://imgur.com/AaOJHbk.png)
 
@@ -87,11 +87,11 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
    ![Imgur](http://imgur.com/UMCZoz2.png)
 
-9. Click **Add Rule** twice.  In the **Port Range** boxes for the two new rules, enter `80` in the first, and `8000` in the second. Make sure the **Source** says **Anywhere**.  Then click **Review and Launch**
+9. Click **Add Rule** twice.  In the **Port Range** boxes for the two new rules, enter `80` in the first, and `8000` in the second. Make sure the **Source** says **Anywhere** (unless you know what you are doing, in which case populate the sources with the subnet you wish to grant access).  Then click **Review and Launch**.  Of you left your source as "Anywhere" a warning may appear about your permissions.  This is expected and not problematic.
 
    ![Imgur](http://imgur.com/rypGkaI.png)
 
-10. Click **Launch**. In the dialog that appears, select **Create a new key pair**. Name this key pair and download it. Do not lose or share the downloaded file!
+10. Click **Launch**. In the dialog that appears, select **Create a new key pair**. Name this key pair and download it. Do not lose or share the downloaded file!  Once you have downloaded it, click **Launch Instances**.  
    ![Imgur](http://imgur.com/Eh3qvhp.png)
    ![Imgur](http://imgur.com/sOU3qbi.png)
 

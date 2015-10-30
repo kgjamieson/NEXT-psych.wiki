@@ -81,7 +81,7 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 7. Expand the root volume to at least 20 GB.  Then click **Next: Tag instance**
 
-   ![Imgur](http://imgur.com/AaOJHbk.png=800x*)
+   ![Imgur](http://imgur.com/AaOJHbk.png)
 
 8. Give your instance a name (what name you choose isn't particularly important, but make it different from any other instances you have created).  Then click **Next: Configure Security Group**
 

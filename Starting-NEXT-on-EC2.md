@@ -92,14 +92,14 @@ For the first three steps, Amazon also provide their own getting started guide, 
    ![Imgur](http://imgur.com/rypGkaI.png)
 
 10. Click **Launch**. In the dialog that appears, select **Create a new key pair**. Name this key pair and download it. Do not lose or share the downloaded file!
-   ![Imgur](http://imgur.com/Eh3qvhp)
+   ![Imgur](http://imgur.com/Eh3qvhp.png)
    ![Imgur](http://imgur.com/sOU3qbi.png)
 
 11. Click **View Instances** button.
 
 12. Locate the instance by name in the list of instances that comes up and click it.  This will bring up the instance details in the lower panel.  In particular, the text after **Public DNS** is the URL of the machine.  Copy this and paste it into a new browser tab to see your NEXT dashboard.  This may take up to 20 minutes to come online after the instance indicates a status of "Running".  
 
-   ![Imgur](http://imgur.com/qv6nKTt)
+   ![Imgur](http://imgur.com/qv6nKTt.png)
 
 13. If your dashboard is not coming up and you have waited a good 20 minutes, right-click your instance in the instance list on the AWS console and select **Reboot**
 

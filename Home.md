@@ -2,6 +2,7 @@ Welcome to the NEXT-psych wiki!
 
 * [Starting NEXT on EC2]
     * [NEXT AMI ID]
+    * [Spot instances]
 * [Spot Instances]
 * [Customization]
 * [Troubleshooting]

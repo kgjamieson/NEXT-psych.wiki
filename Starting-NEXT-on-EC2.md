@@ -14,14 +14,16 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 * Create (or otherwise possess):
  * An AWS account
- * An AWS access key ID
- * An AWS secret key
+ * An [AWS access key ID][AWS docs] (needed after NEXT starts)
+ * An [AWS secret key][AWS docs] (needed after NEXT starts)
  * A named AWS keypair
 * Start an EC2 machine with the following specifications:
  * Amazon machine image (AMI) with the ID specified [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID)
  * Machine type `c3.8xlarge` or better
  * At least 20 GB of storage
  * Ports 80 and 8000 open to the world (or to only the IPs of every computer you want to allow, if you know these in advance and care about this)
+
+[AWS docs]:http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSGettingStartedGuide/AWSCredentials.html
 
 ### <a name="account"></a>Create an Amazon AWS account
 
@@ -104,4 +106,3 @@ For the first three steps, Amazon also provide their own getting started guide, 
 13. If your dashboard is not coming up and you have waited a good 20 minutes, right-click your instance in the instance list on the AWS console and select **Reboot**
 
    ![Imgur](http://imgur.com/eLfWGTl.png)
-

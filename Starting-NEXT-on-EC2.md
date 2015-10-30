@@ -41,7 +41,7 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 3. Click the **create new access key** button. In the corresponding pop-up, click **show access keys**. Write your Access Key ID and Secret Access Key down or save them to a secure location for later reference.
 
-### <a name="keypair"></a>Create a key pair
+<! -- ### <a name="keypair"></a>Create a key pair
 
 1. Go to the AWS EC2 console. 
 
@@ -53,7 +53,7 @@ For the first three steps, Amazon also provide their own getting started guide, 
    ```
    $ chmod 400 [my_private_key_name].pem
    ```
-
+-->
 
 ### <a name="start"></a>Start NEXT on EC2
 

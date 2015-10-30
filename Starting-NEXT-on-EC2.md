@@ -69,43 +69,40 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 4. Select **Community AMIs** on the left-side panel and search for the AMI ID found [here](https://github.com/kgjamieson/NEXT-psych/wiki/NEXT-AMI-ID). Once you find it, click **Select** on the right.
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/16xcEmD.png)
 
 5. Select a machine type to suit your needs.  Active learning experiments require a lot of computation resources.  We recommend at least type `c3.8xlarge` which has 32 cores and 60GB of memory if you plan on running an experiment that has a large number of participants.  Then click **Next: Configure Instance Details**.
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/hnNJpGr.png)
 
 6. If money is no object for you, click **Next: Add storage**.  Otherwise, there is a potentially cheaper option accessible from this screen, but with several caveats.  To read about this and its potential ramifications, [click here](Spot_instances).  Click on **Next: Add Storage**
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/0qoRM9S)
 
 7. Expand the root volume to at least 20 GB.  Then click **Next: Tag instance**
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/AaOJHbk)
 
 8. Give your instance a name (what name you choose isn't particularly important, but make it different from any other instances you have created).  Then click **Next: Configure Security Group**
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/UMCZoz2.png)
 
 9. Click **Add Rule** twice.  In the **Port Range** boxes for the two new rules, enter `80` in the first, and `8000` in the second. Make sure the **Source** says **Anywhere**.  Then click **Review and Launch**
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/rypGkaI.png)
 
 10. Click **Launch**. In the dialog that appears, select **Create a new key pair**. Name this key pair and download it. Do not lose or share the downloaded file!
-
-   ![Imgur]()
+   ![Imgur](http://imgur.com/Eh3qvhp)
+   ![Imgur](http://imgur.com/sOU3qbi.png)
 
 11. Click **View Instances** button.
 
 12. Locate the instance by name in the list of instances that comes up and click it.  This will bring up the instance details in the lower panel.  In particular, the text after **Public DNS** is the URL of the machine.  Copy this and paste it into a new browser tab to see your NEXT dashboard.  This may take up to 20 minutes to come online after the instance indicates a status of "Running".  
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/qv6nKTt)
 
 13. If your dashboard is not coming up and you have waited a good 20 minutes, right-click your instance in the instance list on the AWS console and select **Reboot**
 
-   ![Imgur]()
+   ![Imgur](http://imgur.com/eLfWGTl.png)
 
 
-### <a name="experiment"></a>Start an experiment on NEXT
-
-Need to figure out how this works

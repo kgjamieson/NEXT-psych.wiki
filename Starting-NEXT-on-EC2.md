@@ -77,11 +77,11 @@ For the first three steps, Amazon also provide their own getting started guide, 
 
 6. If money is no object for you, click **Next: Add storage**.  Otherwise, there is a potentially cheaper option accessible from this screen, but with several caveats.  To read about this and its potential ramifications, [click here](Spot_instances).  Click on **Next: Add Storage**
 
-   ![Imgur](http://imgur.com/0qoRM9S)
+   ![Imgur](http://imgur.com/0qoRM9S.png)
 
 7. Expand the root volume to at least 20 GB.  Then click **Next: Tag instance**
 
-   ![Imgur](http://imgur.com/AaOJHbk)
+   ![Imgur](http://imgur.com/AaOJHbk.png=800x*)
 
 8. Give your instance a name (what name you choose isn't particularly important, but make it different from any other instances you have created).  Then click **Next: Configure Security Group**
 
